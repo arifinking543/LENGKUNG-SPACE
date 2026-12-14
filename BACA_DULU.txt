@@ -1,0 +1,13 @@
+LENGKUNG SPACE - CARA MENGAKSES (RINGAN)
+
+Isi: index.html | jalankan.py | assets/ (logo, foto, buku, game) | video/ (lengkung-480.mp4 dan lengkung-720.mp4)
+
+Kualitas video otomatis menyesuaikan perangkat:
+  HP (layar kecil) -> 480p | Tablet -> 720p | Desktop/laptop -> 1080p (hanya di paket FULL)
+Pengguna juga bisa memilih sendiri di bawah video: Otomatis / Ringan 480p / HD 720p / Full 1080p.
+
+A. Di laptop/PC:  ekstrak zip, buka terminal di folder itu, jalankan  python jalankan.py  lalu buka http://localhost:8000
+B. Di HP/tablet satu Wi-Fi dengan laptop: jalankan  python jalankan.py  lalu buka http://IP-LAPTOP:8000 (cek IP dengan ipconfig)
+C. GitHub Pages: buat repository PUBLIC, seret semua isi folder (index.html, jalankan.py, assets, video) lewat "uploading an existing file", Commit,
+   lalu Settings > Pages > Deploy from a branch > main > /(root) > Save. Link: https://USERNAME.github.io/NAMA-REPO/
+D. Google Sites: setelah online, Sisipkan > Sematkan > Dengan URL > tempel link.
